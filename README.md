@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**ethanvance730/ethanvance730** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 🌱 Currently learning Python
+- 💻 Interested in programming, automation, and problem solving
+- 🚀 Building small projects to improve my coding skills
+- 📚 Learning one step at a time
 
-Here are some ideas to get you started:
+## What I'm Learning
+- Variables and Data Types
+- Lists and Dictionaries
+- Functions
+- Loops
+- Error Handling
+- File I/O
+- Basic OOP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+- 🔐 Password Generator
+- ✊ Rock Paper Scissors Game
+- 📂 File Handling Practice Scripts
+
+## Goals for 2026
+- Complete Python fundamentals
+- Learn Object-Oriented Programming deeply
+- Build real-world Python projects
+- Start contributing to Open Source
+- Learn Git and GitHub professionally
+
+## Tech Stack
+
+```text
+Python
+Git (Learning)
+GitHub
+```
+
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
+
+## Connect With Me
+
+Feel free to explore my repositories and follow my learning journey!
